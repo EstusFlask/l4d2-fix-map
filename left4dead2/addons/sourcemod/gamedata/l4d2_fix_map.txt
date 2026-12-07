@@ -1,0 +1,33 @@
+"Games"
+{
+    "left4dead2"
+    {
+        "Functions"
+        {
+            "InfoChangelevel::StartChangeLevel"
+            {
+                "signature" "InfoChangelevel::StartChangeLevel"
+                "callconv"  "thiscall"
+                "return"    "void"
+                "this"      "entity"
+                "arguments"
+                {
+                    "checkpoint"
+                    {
+                        "type" "objectptr"
+                    }
+                }
+            }
+        }
+        "Signatures"
+        {
+            // Signature documented by Left4Downtown2 in gamedata/left4downtown.l4d2.txt.
+            "InfoChangelevel::StartChangeLevel"
+            {
+                "library" "server"
+                "windows" "\x55\x8B\xEC\xA1\x2A\x2A\x2A\x2A\x83\x78\x30\x00\x56\x8B\xF1\x74"
+                "linux"   "@_ZN15InfoChangelevel16StartChangeLevelEPK10Checkpoint"
+            }
+        }
+    }
+}
